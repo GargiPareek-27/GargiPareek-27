@@ -6,10 +6,10 @@
 
 <p><b>CSE @ IIIT Pune · Exploring how to make LLMs actually useful</b></p>
 
-<img src="https://img.shields.io/badge/LLM%20Engineering-6D28D9?style=for-the-badge" alt="LLM inference" />
+<img src="https://img.shields.io/badge/LLM%20Engineering-6D28D9?style=for-the-badge" alt="LLM engineering" />
 <img src="https://img.shields.io/badge/Open%20to-Internships-16A34A?style=for-the-badge" alt="Open to internships" />
 
-<br/><br/>
+<br/>
 
 <a href="https://www.linkedin.com/in/gargi-pareek-004895364"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:gargipareek2007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
